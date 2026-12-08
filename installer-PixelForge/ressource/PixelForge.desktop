@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=PixelForge
+
+Comment=Lancer la station PixelForge
+
+Exec=/home/admin/PixelForge/Scripts/Launcher.sh
+Icon=/home/admin/PixelForge/img-ressource/launcher.png
+
+Terminal=false
+
+Categories=Development;
+StartupNotify=false
